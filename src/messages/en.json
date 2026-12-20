@@ -1,13 +1,13 @@
 {
   "Metadata": {
-    "siteTitle": "Mariyam Chemrah — Senior Full-Stack Engineer",
+    "siteTitle": "Mariyam Chemrah — Senior Full-Stack & AI Engineer",
     "titleTemplate": "%s · Mariyam Chemrah",
-    "siteDescription": "Mariyam Chemrah — senior full-stack engineer with 8+ years building SaaS platforms, REST APIs, dashboards and e-commerce with PHP (Laravel, Symfony), React, Next.js and TypeScript. Based in Casablanca, open to remote and international work.",
+    "siteDescription": "Mariyam Chemrah — senior full-stack & AI engineer with 8+ years building SaaS platforms, REST APIs, dashboards and e-commerce with PHP (Laravel, Symfony), React, Next.js and TypeScript. Based in Casablanca, open to remote and international work.",
     "ogDescription": "Deep roots in the back end, a canopy in React. 8+ years building SaaS, APIs and e-commerce. Open to remote & international roles and freelance projects.",
     "twitterDescription": "Deep roots in the back end, a canopy in React. SaaS, APIs, e-commerce · Laravel · Symfony · React · Next.js.",
-    "ogImageAlt": "Mariyam Chemrah — Senior Full-Stack Engineer. Choose your path: build a project or hire an engineer.",
+    "ogImageAlt": "Mariyam Chemrah — Senior Full-Stack & AI Engineer. Choose your path: build a project or hire an engineer.",
     "home": {
-      "title": "Mariyam Chemrah — Senior Full-Stack Engineer · Choose your path",
+      "title": "Mariyam Chemrah — Senior Full-Stack & AI Engineer · Choose your path",
       "description": "Have an idea to grow, or hiring an engineer? Pick your path to Mariyam Chemrah’s freelance or engineering portfolio."
     },
     "work": {
@@ -15,15 +15,15 @@
       "description": "Websites, SaaS, APIs and e-commerce built end to end by Mariyam Chemrah, a full-stack developer with 8+ years of experience. Casablanca and remote."
     },
     "hire": {
-      "title": "Senior Full-Stack Engineer",
-      "description": "Senior full-stack engineer — PHP (Laravel, Symfony), React, Next.js, TypeScript. 8+ years of SaaS, APIs and e-commerce. Open to remote and international roles."
+      "title": "Senior Full-Stack & AI Engineer",
+      "description": "Senior full-stack & AI engineer — PHP (Laravel, Symfony), React, Next.js, TypeScript. 8+ years of SaaS, APIs and e-commerce. Open to remote and international roles."
     }
   },
   "Common": {
     "name": "Mariyam Chemrah",
     "firstName": "Mariyam",
-    "role": "Senior Full-Stack Engineer",
-    "tagline": "Full-stack engineer",
+    "role": "Senior Full-Stack & AI Engineer",
+    "tagline": "Full-stack & AI engineer",
     "skipToContent": "Skip to main content",
     "languageNav": "Language",
     "mainNav": "Main",
@@ -86,7 +86,7 @@
       "eyebrowShort": "Below ground · recruiters"
     },
     "horizon": {
-      "greeting": "Hello, I’m Mariyam — full-stack engineer.",
+      "greeting": "Hello, I’m Mariyam — full-stack & AI engineer.",
       "question": "Which way are you growing?"
     },
     "seed": {
@@ -203,6 +203,16 @@
           "category": "Data · Personalisation",
           "title": "Lead tracking that personalises content",
           "body": "Collected and analysed lead-tracking data to tailor what visitors see and lift engagement."
+        },
+        "sensnap": {
+          "category": "AI · Language learning · Side project",
+          "title": "Sensnap — a context dictionary powered by AI",
+          "body": "Snap a page, get the sense. Type, paste or scan a text, select a word or idiom, and get only the meaning used in that sentence, with a simple explanation, a new example and an illustration. In progress: built with Next.js, TypeScript and the Claude API, with unit and end-to-end tests on five screen sizes."
+        },
+        "drima": {
+          "category": "Education · Brand platform",
+          "title": "Dr. Ima — a brand and learning platform for an English coach",
+          "body": "Website concept for an English coach and academic mentor: a shop for digital guides and study plans, 1:1 coaching and CV-review bookings, and study-abroad support, in an elegant burgundy academic identity. Planned: online payments and a client dashboard."
         }
       }
     },
@@ -279,7 +289,7 @@
         "languages": "English · Français · العربية"
       },
       "ctaPrimary": "Get in touch",
-      "photoAlt": "Mariyam Chemrah, senior full-stack engineer",
+      "photoAlt": "Mariyam Chemrah, senior full-stack & AI engineer",
       "badges": {
         "experienceLabel": "experience",
         "experienceValue": "<accent>8+</accent> years",
@@ -415,6 +425,10 @@
         }
       },
       "certs": {
+        "scrimbaAi": {
+          "title": "The AI Engineer Path",
+          "detail": "Scrimba · In progress, 2026"
+        },
         "delf": {
           "title": "DELF B2",
           "detail": "Institut français de Casablanca · 2022"
@@ -444,7 +458,7 @@
       }
     },
     "contact": {
-      "prompt": "$ ./hire --role=\"senior full-stack\"",
+      "prompt": "$ ./hire --role=\"senior full-stack & ai\"",
       "title": "Building a team<br></br>that ships? <accent>Let’s talk.</accent>",
       "relocation": "Remote / relocation: {preference}",
       "relocationPreference": "",

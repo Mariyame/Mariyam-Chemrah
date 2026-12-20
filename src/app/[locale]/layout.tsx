@@ -13,9 +13,9 @@ import { GoogleTagManager } from "@next/third-parties/google";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://mariyam-chemrah.dev";
 const NAME = "Mariyam Chemrah";
-const ROLE = "Senior Full-Stack Engineer";
+const ROLE = "Senior Full-Stack & AI Engineer";
 const DESCRIPTION =
-  "Mariyam Chemrah — senior full-stack engineer with 8+ years building SaaS platforms, REST APIs, dashboards and e-commerce with PHP (Laravel, Symfony), React, Next.js and TypeScript. Based in Casablanca, open to remote and international work.";
+  "Mariyam Chemrah — senior full-stack & AI engineer with 8+ years building SaaS platforms, REST APIs, dashboards and e-commerce with PHP (Laravel, Symfony), React, Next.js and TypeScript. Based in Casablanca, open to remote and international work.";
 
 const LINKEDIN = process.env.LINKEDIN_URL ?? "https://www.linkedin.com/in/mariyam-chemrah-2a236199/";
 const GITHUB = process.env.GITHUB_URL ?? "https://github.com/Mariyame";
@@ -77,6 +77,7 @@ export const metadata: Metadata = {
   keywords: [
     "Mariyam Chemrah",
     "senior full-stack engineer",
+    "AI engineer",
     "full-stack developer",
     "freelance developer Morocco",
     "Laravel developer",

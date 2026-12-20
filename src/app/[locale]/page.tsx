@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ForkScene } from "@/components/landing/ForkScene";
 
 export const metadata: Metadata = {
-  title: { absolute: "Mariyam Chemrah — Senior Full-Stack Engineer · Choose your path" },
+  title: { absolute: "Mariyam Chemrah — Senior Full-Stack & AI Engineer · Choose your path" },
   description:
     "Have an idea to grow, or hiring an engineer? Pick your path to Mariyam Chemrah’s freelance or engineering portfolio.",
   alternates: { canonical: "/" },

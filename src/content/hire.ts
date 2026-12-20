@@ -26,7 +26,7 @@ export const JOBS: readonly { key: string; bullets?: number }[] = [
 export const PRACTICE_KEYS = ["solid", "review", "performance", "docs"] as const;
 
 export const DEGREE_KEYS = ["bachelor", "technician"] as const;
-export const CERT_KEYS = ["delf", "voxy", "duolingo"] as const;
+export const CERT_KEYS = ["scrimbaAi", "delf", "voxy", "duolingo"] as const;
 
 
 export const LANGUAGES: readonly { key: string; level: number }[] = [

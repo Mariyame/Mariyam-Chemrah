@@ -3,10 +3,10 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Mariyam Chemrah — Senior Full-Stack Engineer",
+    name: "Mariyam Chemrah — Senior Full-Stack & AI Engineer",
     short_name: "Mariyam",
     description:
-      "Senior full-stack engineer — SaaS, APIs and e-commerce with Laravel, Symfony, React and Next.js.",
+      "Senior full-stack & AI engineer — SaaS, APIs and e-commerce with Laravel, Symfony, React and Next.js.",
     start_url: "/",
     scope: "/",
     display: "standalone",

@@ -38,6 +38,8 @@ export const PROJECTS: readonly Project[] = [
   { key: "emi", tags: ["Laravel", "Next.js", "CMS"], layout: "feature", tone: "forest", image: "/images/projects/emi/cover.webp", href: "https://www.europemarocimmo.com/" },
   { key: "myWall", tags: ["Laravel", "PayPal", "CMI"], layout: "feature", tone: "lichen", image: "/images/projects/mywall/cover.webp", href: "https://my-wall.fr" },
   { key: "add", tags: ["Laravel queues", "WordPress", "Webhooks"], layout: "feature", tone: "forest", image: "/images/projects/add/cover.webp", href: "https://www.autodealersdigital.com/" },
+  { key: "sensnap", tags: ["Next.js", "TypeScript", "Claude API"], layout: "feature", tone: "lichen", image: "/images/projects/sensnap/cover.webp" },
+  { key: "drima", tags: ["UX/UI", "E-commerce", "Booking"], layout: "feature", tone: "forest", image: "/images/projects/drima/cover.webp" },
   { key: "ga4", tags: ["PHP", "GA4 Admin & Data APIs"], layout: "card" },
   { key: "leadTracking", tags: ["JavaScript", "MongoDB", "Python / FastAPI"], layout: "card" },
 ];
